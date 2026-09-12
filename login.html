@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login / Register</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQysVULxVBs4sCkJzmvRSzd6KVLwYU3RXnQem_bDI8SQg&s=10');
+    background-repeat: no-repeat; 
+    background-size: cover;         
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: green;
+}
+
+.link {
+    color: #007bff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.link:hover {
+    text-decoration: line;
+    color: crimson;
+
+}
+
+.hidden {
+    display: none;
+}
+.one {
+    color: #007bff;
+    transition: 0.3s;
+}
+.one :hover{
+    color: red;
+}
+a{
+    justify-content: space-between;
+    color: #007bff;
+    text-decoration: none;
+    padding-bottom: 50px;
+}
+</style>
+
+</head>
+
+<div class="container">
+
+   
+    <div id="loginForm">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <h2 class="one" >Login</h2>
+        
+        <input type="text" id="loginUser" placeholder="Username">
+        <input type="password" id="loginPass" placeholder="Password">
+        <button onclick="login()">Login</button>
+
+        <p class="link" onclick="showRegister()">Create Account</p>
+        <p class="link" onclick="forgotPassword()">Forgot Password?</p>
+    </div>
+
+    <!-- REGISTER FORM -->
+    <div id="registerForm" class="hidden">
+        <h2>Register</h2>
+        <input type="text" id="regUser" placeholder="Username">
+        <input type="password" id="regPass" placeholder="Password">
+        <button onclick="register()">Register</button>
+
+        <p class="link" onclick="showLogin()">Already have account? Login</p>
+    </div>
+
+</div>
+
+<script>
+// Dummy storage (browser me)
+let savedUser = "";
+let savedPass = "";
+
+// LOGIN
+function login() {
+    let u = document.getElementById("loginUser").value;
+    let p = document.getElementById("loginPass").value;
+
+    if(u === savedUser && p === savedPass) {
+        alert("Login Successful ");
+    } else {
+        alert("Invalid Username or Password ");
+    }
+}
+
+// REGISTER
+function register() {
+    savedUser = document.getElementById("regUser").value;
+    savedPass = document.getElementById("regPass").value;
+
+    alert("Registration Successful 🎉");
+    showLogin();
+}
+
+// SWITCH FORMS
+function showRegister() {
+    document.getElementById("loginForm").classList.add("hidden");
+    document.getElementById("registerForm").classList.remove("hidden");
+}
+
+function showLogin() {
+    document.getElementById("registerForm").classList.add("hidden");
+    document.getElementById("loginForm").classList.remove("hidden");
+}
+
+// FORGOT PASSWORD
+function forgotPassword() {
+    let user = prompt("Enter your username:");
+
+    if(user === savedUser) {
+        alert("Your password is: " + savedPass);
+    } else {
+        alert("Bot register your account 😯");
+    }
+}
+</script>
+
+</body>
+</html>

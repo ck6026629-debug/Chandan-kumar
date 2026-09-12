@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT HOSTEL</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt3--guvC5vSovpKHz-NBhTl2zLM7io7cj_ztbHzj04A&s=10" type="image/x-icon">
+
+</head>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-color:gray;
+        color:black;
+        padding: 10px 0;
+        justify-content: space-between;
+    }
+
+    nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: right;
+        text-align: right;
+    }
+
+    nav ul li {
+        margin: 0 15px;
+    }
+
+    nav ul li a {
+        color: #fff;
+        text-decoration: none;
+    }
+    nav img {
+        margin-right: 10px;
+        border-radius: 50%;
+
+
+    }
+    nav ul :hover{
+        color:red;
+    }
+    
+
+    main {
+        padding: 20px;
+        text-align: left;
+
+    }
+    .slider {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+    font-size: 16px;
+    border: transparent;
+    border-radius: 30px ;
+
+}
+
+.slider img {
+    width: 100%;
+    height: 400px;
+    text-align: center;
+    object-fit: cover;
+    position: absolute;
+    opacity: 0;
+    transition: 1s;
+}
+
+.slider img.active {
+    opacity: 1;
+}
+    footer{
+        background-color: #333;
+        color:aqua;
+        padding:10px;
+        text-decoration: none;
+    }
+    footer h2{
+        text-align: center;
+        color: #fff;
+    }
+    
+    footer p{
+        text-align: center;
+        color:aliceblue;
+    }
+    span h1 p{
+        display: inline-block;
+        width: 50%;
+        vertical-align: top;
+        display: flex;
+        flex-direction: column;
+    }
+    main{
+        display: flex;
+        text-align: right;
+        align-items: right;
+        justify-content: space-between;
+    }
+    .one{
+        display: flex;
+        justify-content: space-between;
+        text-align: right;
+
+    }
+    .one button{
+        text-align: right;
+        justify-items: right;
+        justify-content: space-between;
+
+    }
+    .one a{
+        text-align: right;
+        justify-content: space-between;
+        align-items: normal;
+        transition: 0.3s;
+
+    }
+    .one a :hover{
+        color: black;
+        background-color: green;
+        transition: 0.3s;
+    }
+    .two {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+}
+
+.text {
+    flex: 1;
+}
+
+.text h1 {
+    font-size: 28px;
+}
+
+.text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Image */
+.two img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+    .features {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 8%;
+    gap: 20px;
+}
+.nine{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 8%;
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    flex: 2;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Image */
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Content */
+.card h3 {
+    margin: 15px 0 10px;
+    font-size: 22px;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .features {
+        flex-direction: column;
+    }
+}
+
+    /* Mobile responsive */
+    @media (max-width: 768px) {
+        .two {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .two img {
+            width: 100%;
+        }
+    }
+</style>
+<body>
+    <header>
+        
+        <nav>
+            <div style="display: flex;">
+            <img style="height:auto" width="80" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkg_xZ2rDnCNFmzsjPZcIxINkRPSrEIncPKeAXmY0kKA&s=10" alt="Logo" style="height: 50px; width: 50px; margin-left: 10px;">
+            <h1>COLLAGE HOSTEL</h1>
+            <div class="one" style="text-align: right; justify-content: space-between; align-items: right;">
+            <a href="login.html"><button>LOGIN</button></a>
+            <a href="https://gkuonline.in/"><button>GKU Online</button></a>
+            <a href="https://admissions.gurukashiuniversity.in/registration/"><button>Admission form</button></a>
+            </div>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <main>
+        <span>
+        <h1>Welcome to Student Hostel Website</h1>
+        <p style="text-align: left;">see in </p>
+        </span>
+
+        <a href="https://erp.gku.ac.in:85/"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThB7pOk3R_L2gtpPNtnlptOpOwTzJ1JdN8TRIVycEIRg&s"
+         alt="hostel image"
+         style="width: 120px; height: auto; border-radius: 10px; text-align: right;">
+        </a> 
+    </main>
+    <div class="slider">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjmcrHiZf66Wc-DwpdWMRF1qwct5Y5eRk178EwO1Mt8A&s" class="active">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIsBCMJgFhoddQBL1BtcXu4IPP1vR5lurXSBX93_zukw&s=10">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbcZQiHMTF0AyGJFBQ8_T9SvWTYWR1JLQOnNz5xvpbfw&s=10">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQysVULxVBs4sCkJzmvRSzd6KVLwYU3RXnQem_bDI8SQg&s=10">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEj5ht8ImqhtFTnL5jv9lKVODQEV9X6yqLS9OGqFAJSQ&s" >
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC82_QACqD3qy5Ay7P6wSQQua6lzXWbMqcp6GdyfucXw&s" >
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvS0FZEobjRLa9-vQCJGn1reMycvTPTRh7nDBk9nyh_w&s=10" >
+
+    </div>
+    <section class="two">
+        <div class="text" style="display: flex; justify-content: space-between;">
+    <h1>GURU KASHI UNIVERSITY , BATHINDA (PUNJAB)
+    <p>Best Private University In Punjab, India - Guru Kashi University<br>
+Guru Kashi University is the best private university in Punjab, delivering quality education with a strong focus on academic excellence, career-oriented learning, and innovation. The university provides a wide range of professional courses covers Engineering, Management, Healthcare, Agriculture, Law, Pharmacy, Computer Applications, Hospitality, and emerging fields designed for future-ready careers.<br><br>
+
+With advanced infrastructure, industry-driven education, and experienced faculty, Guru Kashi University, the best university in Punjab, builds careers that stand strong in a competitive global environment. It empowers students with strong placement support, industry exposure, and career-focused training for real-world success. Students gain valuable experience through internships, industrial visits, mock interviews, aptitude training, and skill development programs that prepare them for real-world challenges with confidence and competence. Backed by strong industry networks and corporate partnerships, Guru Kashi University helps students step confidently into successful professional journeys.</p>
+    </div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtPpfjM5MLIxDfcCgGcXGHy9adF1xYXB7B6DyfWziqgw&s" height="400px" width="500px" style="border-radius: 30px;" alt="collage image">
+    
+    </section>
+    <section class="features">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5">
+        <h3>Comfortable Rooms</h3>
+        <p>
+            Our hostel provides clean and well-furnished rooms with proper ventilation,
+            comfortable beds, and a peaceful environment for study and rest.
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f">
+        <h3>Healthy Food</h3>
+        <p>
+            We offer hygienic and nutritious meals prepared with quality ingredients,
+            ensuring students stay healthy and energized every day.
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVVp1cgFb5XxVDCstQE8GfjtPoCHD886eyeMXXFIg1Hw&s=10">
+        <h3>Safe Environment</h3>
+        <p>
+            Our hostel ensures 24/7 security, CCTV surveillance, and a safe environment
+            so students can live without worry and focus on their studies.
+        </p>
+    </div>
+
+</section>
+    <section class="nine">
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO0_qP-KfPw7MbOs3H7QuFCpF1XRBMSl7_rltR_XOMmw&s=10">
+        <h3>No ragging in hostel ya campus</h3>
+        <p>
+            Our hostel strictly follows a zero-tolerance policy against ragging. 
+            Any form of ragging is strictly prohibited and will result in strict disciplinary action..
+        </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKLpvzYE7GJ7rI660guonUVRY61IgBFoE341ki88etjA&s">
+        <h3>Cleaning & Hygiene </h3>
+        <p>
+            Our hostel maintains high standards of cleanliness and hygiene to ensure a healthy living environment. 
+            Regular cleaning of rooms and common areas is done to provide comfort and safety to all students.
+        </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSB-xDBGnCv-oWhQQNzt7YwAHZZj2VX3Bs03QesxA0_A&s=10">
+        <h3>Clean Drinking Water</h3>
+        <p>
+           Our hostel provides clean and safe drinking water for all students.
+            Proper water facilities are available 24/7 to ensure hygiene and health.
+        </p>
+    </div>
+
+
+    </section>
+
+  <footer>  
+    <h2>Information</h2> 
+    <p>Guru Kashi University, Talwandi Sabo, Bathinda (Punjab) - 151302</p>
+   <p> Contact no:  +91-99142-83400 &nbsp;&nbsp; , +91-99142-86400 <br>
+    Email id : info@gku.ac.in</p>
+        <p>&copy; 2024 Student Hostel. All rights reserved.</p>
+    </footer>
+    <script>
+        let slides = document.querySelectorAll(".slider img");
+        let index = 0;
+
+     setInterval(() => {
+     slides[index].classList.remove("active");
+     index = (index + 1) % slides.length;
+     slides[index].classList.add("active");
+     }, 3000);
+    </script>
+</body>
+</html>

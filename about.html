@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpbPY5yORJNrNBIrXH-dzqeG9xa97iHDZtZqKcOwIN7w&s=10" type="image/x-icon">
+</head>
+<style>
+ body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f4f4;
+    }
+
+    header {
+        background-color:gray;
+        color:black;
+        padding: 10px 0;
+    }
+    nav img {
+        border-radius: 120px;
+
+
+    }
+
+    nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: right;
+        text-align: right;
+    }
+
+    nav ul li {
+        margin: 0 15px;
+    }
+
+    nav ul li a {
+        color: #fff;
+        text-decoration: none;
+    }
+   
+
+/* Section */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    background: white;
+}
+
+/* Text */
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* Button */
+.about-text a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.about-text a:hover {
+    background: #0056b3;
+}
+
+/* Image */
+.about-img {
+    flex: 1;
+    text-align: center;
+}
+
+.about-img img {
+    width: 80%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+footer{
+    color: aliceblue;
+    text-align: center;  
+}
+
+.footer {
+    background: #111;
+    color: #ccc;
+    padding: 40px 10%;
+}
+
+.footer h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.line {
+    width: 60px;
+    height: 3px;
+    background: #f1c40f;
+    margin-bottom: 20px;
+}
+
+/* Info */
+.info {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+}
+
+.info i {
+    color: white;
+    width: 20px;
+}
+
+/* Social Icons */
+.social {
+    margin-top: 20px;
+}
+
+.social a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: #222;
+    color: white;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    background: #f1c40f;
+    color: black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 100%;
+        margin-top: 20px;
+    }
+}
+</style>
+<body>
+    <header>
+        <nav>
+            <div style="display: flex;">
+            <img style="height:auto" width="80" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkg_xZ2rDnCNFmzsjPZcIxINkRPSrEIncPKeAXmY0kKA&s=10" alt="Logo" style="height: 50px; width: 50px; margin-left:10px;">
+            <h1>COLLAGE HOSTEL</h1>
+             </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+<section class="about">
+
+    <!-- LEFT TEXT -->
+    <div class="about-text">
+        <h2>About Our Hostel</h2>
+
+        <p>
+            Our hostel provides a comfortable and safe environment for students.
+            We focus on quality living, clean rooms, and a friendly atmosphere
+            where students can study and grow together.<br><br>
+
+            We offer modern facilities including WiFi, mess services,
+            security, and study areas. Our goal is to provide a home-like
+            experience for students while supporting their academic journey.
+        </p>
+
+        <a href="https://www.gku.ac.in/admissions/hostel-fee">HOSTEL FEE</a>
+        <a href="https://youtu.be/wl5TKWrdFvU?si=f64N82j9DPT4tbiH">LEARN MORE</a>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="about-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhxUx5FYJrGKSCjqCJmidiqlJe5BsDIJyyQ_HwA-MBgw&s=10" alt="Hostel">
+    </div>
+
+</section>
+<footer class="footer">
+     <h2>Information</h2>
+    <div class="line"></div>
+
+    <div class="info">
+        <i class="fa-solid fa-location-dot"></i>
+        Guru Kashi University, Talwandi Sabo, Bathinda (Punjab) - 151302
+    </div>
+
+    <div class="info">
+        <i class="fa-solid fa-phone"></i>
+        +91-99142-83400 &nbsp;&nbsp;
+        <i class="fa-solid fa-phone"></i>
+        +91-99142-86400
+    </div>
+
+    <div class="info">
+        <i class="fa-solid fa-envelope"></i>
+        info@gku.ac.in
+    </div>
+
+    <div class="social">
+        <a href="https://api.whatsapp.com/send/?phone=919914283400&text&type=phone_number&app_absent=0"><i class="fa-brands fa-whatsapp"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ02Zu33YkwMxUTIyO7t_qw_bywcv8LmeJ2wfFVQDbKbQ&s=10" height="auto" width="40px" style="border-radius: 50%;"></a>
+        <a href="https://www.facebook.com/gurukashiuniversity"><i class="fa-brands fa-facebook-f"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHbknEMjPG714X55r_VnFrqeTVEEq6nJoSxhLqHFD6gQ&s=10" height="auto" width="40px" style="border-radius: 50%;"></a>
+        <a href="https://www.instagram.com/_gurukashiuniversity/"><i class="fa-brands fa-instagram"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx9iCnoWNr47HoCH-oba-jF9imvwKUoq_DAPm7ohNBxQ&s=10" height="auto" width="40px" style="border-radius: 50%;"></a>
+        <a href="https://www.linkedin.com/school/gurukashiuniversity/"><i class="fa-brands fa-linkedin-in"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRshlxmWQqXbKixmtIxdgf28QitUKQAcNNfI5PaZASMrQ&s=10" height="auto" width="40px" style="border-radius: 50%;"></a>
+        <a href="https://x.com/gurukashiuniv"><i class="fa-brands fa-x-twitter"></i><img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Twitter-new-logo.jpg" height="auto" width="40px" style="border-radius: 50%;"></a>
+        <a href="https://www.youtube.com/@GuruKashiUniversityGKUOfficial"><i class="fa-brands fa-youtube"></i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8w1ZhhVwpXs37qbcMptHV9nsvf65cMF0s1-N2Kt11iw&s" height="auto" width="40px" style="border-radius: 50%;"></a>
+    </div>
+    <p><p>&copy; 2024 Student Hostel. All rights reserved.</p></p>
+</footer>
+
+</body>
+</html>
